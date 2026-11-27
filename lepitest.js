@@ -419,7 +419,7 @@ $$('.v').forEach(f=>{f.innerHTML += ' × ' + f.nextElementSibling.innerHTML});
 $$('.xp').forEach(f=>{f.innerHTML = f.innerHTML.replace(/(.+)/,'"$1"')});
 
 // Restore export button
-$('#dots').style.fill = 'none'; $$('.ex').forEach(f=>{f.style.fill = '#666'});
+$('#dots').style.fill = 'none'; $('.ex').style.fill = '#77F';
 
 
 
