@@ -326,7 +326,7 @@ var testArrayBS = [];
 var testArraySY = [];
 
 // Collect all names
-$$('p[id]:not(.o),.e,.e2,.d,.d2').forEach(f=>{
+$$('p[id],.e,.e2,.d,.d2').forEach(f=>{
 
 if (f.matches('.e')) testArrayE.push(f.innerHTML);
 if (f.matches('.e2')) testArrayE2.push(f.innerHTML);
@@ -405,7 +405,7 @@ console.log('⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯�
 
 // TSV converter
 var file_cont = 'META_DATASET\tLepitaxa-' + version + '\nMETA_ORIGIN\thttps://lepitaxa.github.io';
-$$('p:not(.b,.z,.l),.bs,.zs,.ls').forEach(f=>{file_cont += '\n' + convert(f.classList) + '\t' + f.innerHTML});
+$$('p:not(.b,.z,.l),.ts,.ls').forEach(f=>{file_cont += '\n' + convert(f.classList) + '\t' + f.innerHTML});
 
 // Generate, click and remove download link
 var file_link = document.createElement('a');
@@ -419,7 +419,7 @@ $$('.v').forEach(f=>{f.innerHTML += ' × ' + f.nextElementSibling.innerHTML});
 $$('.xp').forEach(f=>{f.innerHTML = f.innerHTML.replace(/(.+)/,'"$1"')});
 
 // Restore export button
-$('#dots').style.fill = 'none'; $$('.ex').forEach(f=>{f.style.fill = '#666'});
+$('#dots').style.fill = 'none'; $('.ex').style.fill = '#77F';
 
 
 
