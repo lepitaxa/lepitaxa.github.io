@@ -106425,7 +106425,7 @@ while (sib) { // Loop for each div
 	if (sib.matches('.k,.v,.v2,.u,.ue,.s,.s3')) sib.innerHTML = genera[ig] + ' ' + sib.innerHTML;
 	if (sib.matches('.b,.s2,.s3')) sib.innerHTML += ' ' + epithets[ie].replace(/( agg.| †)/,'');
 	if (sib.matches('p:not(.o,.v,.v2,.e,.e2,.d,.d2,.n,.r,.r2,.l,.p,.p2)')) sib.id = sib.classList + '$' + sib.innerHTML.toLowerCase().replace(/ /g,'_');
-	if (sib.matches('.a,.ae,.c,.w,.g')) sib.innerHTML = '<a class="link" href = "https://lepitaxa.github.io#' + sib.id + '" title="→ Lepitaxa-Link"></a>' + sib.innerHTML;
+	if (sib.matches('.a,.ae,.c,.w,.g')) sib.innerHTML = '<a class="link" href = "https://lepitaxa.github.io/#' + sib.id + '" title="→ Lepitaxa-Link"></a>' + sib.innerHTML;
 	if (sib.matches('.v')) sib.innerHTML += ' × ' + genera[ig] + ' ' + sib.nextElementSibling.innerHTML;
 	if (sib.matches('.b,.z')) sib.innerHTML = '<span class="ts">' + sib.innerHTML.replace('× ','') + '</span> <span class="ns">' + sib.nextElementSibling.innerHTML + '</span>';
 	if (sib.matches('.l')) {var sib2 = sib.nextElementSibling.innerHTML; sib.innerHTML = '<span class="ls">' + sib.innerHTML + '</span>, ';
@@ -106457,8 +106457,9 @@ function sload() {spc.forEach(f=>{f.classList.add('open'); f.nextElementSibling.
 function iload() {console.log(window.location.href); var url = new RegExp(RegExp.escape(window.location.href)); spc.forEach(f=>{if (url.test(f.nextElementSibling.innerHTML)) {console.log('This one gives a match!'); f.classList.add('open'); f.nextElementSibling.classList.remove('hide')}})}; // Open only spoilers containing URL taxon ID
 
 // Troubleshooting iload() ... why is it broken after pushing to main, but works just fine locally???
-// Step 1: Check var url even gives a fitting value ... --> send to console
-// Step 2: Check if the comparison with taxa links gives a match --> send to console
+// Step 1: Check var url even gives a fitting value ... --> send to console >>> SUCCESSFUL, url does show an additional "/" however, compared to the tax direct links >>> Possible fix: Add said "/" in line 108729
+// Step 2: Check if the comparison with taxa links gives a match --> send to console >>> FAILED, no match found
+// Step 3: Try the "/" fix in line 108729
 
 function togLn() {Lns.forEach(f=>{f.classList.toggle('de')}); $$('.EN,.DE').forEach(f=>{f.classList.toggle('hide')}); setT()}; // Toggle lang
 function setT() {var m = $('.x9').matches('.de');
