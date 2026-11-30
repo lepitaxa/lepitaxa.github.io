@@ -106454,13 +106454,7 @@ $('header').style.display = "none";	////INIT complete
 
 // MAIN FUNCTIONS
 function sload() {spc.forEach(f=>{f.classList.add('open'); f.nextElementSibling.classList.remove('hide')})}; // Open all spoilers
-function iload() {console.log(window.location.href); var url = new RegExp(RegExp.escape(window.location.href)); spc.forEach(f=>{if (url.test(f.nextElementSibling.innerHTML)) {console.log('This one gives a match!'); f.classList.add('open'); f.nextElementSibling.classList.remove('hide')}})}; // Open only spoilers containing URL taxon ID
-
-// Troubleshooting iload() ... why is it broken after pushing to main, but works just fine locally???
-// Step 1: Check var url even gives a fitting value ... --> send to console >>> SUCCESSFUL, url does show an additional "/" however, compared to the tax direct links >>> Possible fix: Add said "/" in line 108729
-// Step 2: Check if the comparison with taxa links gives a match --> send to console >>> FAILED, no match found
-// Step 3: Try the "/" fix in line 108729
-
+function iload() {var url = new RegExp(RegExp.escape(window.location.href)); spc.forEach(f=>{if (url.test(f.nextElementSibling.innerHTML)) {f.classList.add('open'); f.nextElementSibling.classList.remove('hide')}})}; // Open only spoilers containing URL taxon ID
 function togLn() {Lns.forEach(f=>{f.classList.toggle('de')}); $$('.EN,.DE').forEach(f=>{f.classList.toggle('hide')}); setT()}; // Toggle lang
 function setT() {var m = $('.x9').matches('.de');
 $('#al').innerHTML = (m) ? 'Alle Taxa zeigen und durchsuchen' : 'Show and search all taxa';
