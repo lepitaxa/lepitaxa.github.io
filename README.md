@@ -34,16 +34,25 @@ Within Lepitaxa, the Lepidopterans are, for faster navigation, divided into four
 
 |Color|English name|German name|Included Taxa|
 |---|---|---|---|
-|----------------|_"Macrolepidopterans"_|_"Großschmetterlinge"_|-----------------------------------------------------|
+|----------------|_"Macrolepidopterans"_|_"Großschmetterlinge"_|---------------------------------------------------------------------------|
 |![#FFFF99,#FFC001](https://placehold.co/110x50/ff9/ffc001?text=PAP)|**Butterflies**|**Tagfalter**|Section Obtectomera / Subsections Rhopalocera + Thyridina (Superfamilies Papilionoidea + Thyridoidea)|
 |![#FFCC66,#FF0000](https://placehold.co/110x50/fc6/f00?text=NOC)|**Owlet Moths**|**Eulen**|Section Obtectomera / Subsection Macroheterocera / Infrasection Noctuina (Superfamily Noctuoidea)|
 |![#CCFFCC,#99CC00](https://placehold.co/110x50/cfc/9c0?text=GEO)|**Geometrid Moths**|**Spannerartige**|Section Obtectomera / Subsection Macroheterocera / Infrasection Geometrina (Superfamily Geometroidea)|
 |![#CCCCFF,#5C01FF](https://placehold.co/110x50/ccf/5c01ff?text=BOM)|**Silkmoths**|**Spinner**|Section Obtectomera / Subsection Macroheterocera / Infrasection Bombycina (Superfamilies Bombycoidea + Lasiocampoidea)|
-|----------------|_"Microlepidopterans"_|_"Kleinschmetterlinge"_|-----------------------------------------------------|
-|![#FFCCFF,#BB00FF](https://placehold.co/110x50/fcf/bb00ff?text=HEM)|**Higher Micromoths**|**Höhere Motten**|Remaining Obtectomeran taxa (Superfamilies Drepanoidea, Pyraloidea, Gelechioidea, etc.)|
+|----------------|_"Microlepidopterans"_|_"Kleinschmetterlinge"_|---------------------------------------------------------------------------|
+|![#FFCCFF,#BB00FF](https://placehold.co/110x50/fcf/bb00ff?text=HIM)|**Higher Micromoths**|**Höhere Motten**|Remaining Obtectomeran taxa (Superfamilies Drepanoidea, Pyraloidea, Gelechioidea, etc.)|
 |![#FFCCCC,#EE0099](https://placehold.co/110x50/fcc/e09?text=COS)|**Cossid Micromoths**|**Bohrerartige**|Section Cossina (Superfamilies Cossoidea and Zygaenoidea)|
 |![#BBFFFF,#1EB9BC](https://placehold.co/110x50/bff/1eb9bc?text=TYP)|**Typical Micromoths**|**Klassische Motten**|Remaining basal Distrysian taxa (Superfamilies Tortricoidea, Yponomeutoidea, Tineoidea, etc.)|
 |![#EEEECC,#AA8855](https://placehold.co/110x50/eec/a85?text=ARC)|**Archaic Micromoths**|**Primitive Motten**|Remaining basal Lepidoptera (Non-Ditrysian, like Adeloidea, Exoporia, Zeugloptera, etc.)|
+
+### How to use
+- **Naviagtion:** The Lepitaxa webpage shows, by default, the entire backbone structure of the order Lepidoptera down to family level. If you want to dive deeper into the tree, click on a family, subfamily, tribe, subtribe, etc. to expand it. Backbone taxa are sorted based on their phylogeny, with crown group / nominate taxa at the top and basal taxa at the bottom of the tree. From genus to (sub)species level, the sorting of taxa is strictly alphabetical.
+
+- **Search:** If you want to view and search the entire Lepidopteran tree, click on the respective icon floating on the top right of the webpage. Then open your browsers native search feature to find any taxon or name within the tree. To do this, press `Ctrl`+`F` on Windows, `⌘`+`F` on Mac or use the `🔍` icon on most mobile browsers.
+
+- **Reset/Reload:** To collapse the tree or reset/reload the page in general, click on the respective icon floating on the top right of the webpage, or use the browsers native reload feature (depending on your system and browser triggered either by `F5`, `Ctrl`+`R`, `⌘`+`R` or simply `⟳`).
+
+- **Direct Links:** All genus- and species-level taxa contain direct links to them. To access these links, click the black dot right in front of the respective taxon. This will open a new browser tab with the direct link's URL located in its adress bar, and will also show the taxon's position relative to the backbone of the tree.
 
 ## Workspace setup
 ### Setting up Git
@@ -136,7 +145,7 @@ These data points form a very long, but simple list, resulting in a strictly lin
 |`b`|BAS|![Gen](https://placehold.co/48x32/EEE/000?text=Gen) ![·sp](https://placehold.co/32/FDD/F00?text=·sp)|Genus of the basionym/original combination|
 |`z`|TS|![Gen](https://placehold.co/48x32/EEE/000?text=Gen)|Type species designation for genus/subgenus/genus synonym|
 |`n`|AUT|![Auts,·YYYY](https://placehold.co/128x32/EEE/000?text=Auts,·YYYY)|Author(s) and year of publication of the basionym/original combination or genus/subgenus|
-|`s`|SYN|![Gen·](https://placehold.co/48x32/FDD/F00?text=Gen·) ![sp](https://placehold.co/32/EEE/000?text=sp) ![·ssp](https://placehold.co/48x32/F5F5F5/AAA?text=·ssp)|Species synonym with different species (+ optional subspecies) epithet|
+|`s`|SYN|![Gen·](https://placehold.co/48x32/FDD/F00?text=Gen·) ![sp](https://placehold.co/32/EEE/000?text=sp) ![·ssp](https://placehold.co/48x32/F5F5F5/AAA?text=·ssp)|Species synonym with different species (+optional subspecies) epithet|
 |`s2`|SYN|![Gen](https://placehold.co/48x32/EEE/000?text=Gen) ![·sp](https://placehold.co/32/F5F5F5/AAA?text=·sp) ![·(s)sp](https://placehold.co/64x32/FDD/F00?text=·(s)sp)|(Sub)species synonym with different genus (+optional species) name|
 |`s3`|SYN|![Gen·](https://placehold.co/48x32/FDD/F00?text=Gen·) ![sp](https://placehold.co/32/EEE/000?text=sp) ![·ssp](https://placehold.co/48x32/FDD/F00?text=·ssp)|Species synonym of former subspecies of the given species epithet|
 |`s4`|SYN|![Gen·](https://placehold.co/48x32/EEE/000?text=Gen·) ![sp](https://placehold.co/32/EEE/000?text=sp) ![·ssp](https://placehold.co/48x32/F5F5F5/AAA?text=·ssp)|(Sub)species synonym with completely different genus and species name|
@@ -387,7 +396,7 @@ The English (`e`, `e2`) and German (`d`, `d2`) common/trivial names of a species
 - 18.3. Common names are supported for the English (`e`, `e2`) and German language (`d`, `d2`) only, with the English ones being listed first.
 - 18.4. Common names must be grouped and sorted BEFORE all basionyms, TS's, synonyms, microspecies or subspecies, and references.
 - 18.5. The common names of each language should be sorted relative to each other according to their importance/prominence in everyday use or according to their preference when a newer name is supposed to phase-out the use of an older one. More important/preferred names should be listed closer to the top.
-- 18.6. The allowed character sets are basic latin (A-Z), extended latin (äáéöüß etc.), apostrophes (U+0027), hyphens (U+002D) and spaces (U+0020).
+- 18.6. The allowed character sets are basic latin (A-z), extended latin (äáéöüß etc.), apostrophes (U+0027), hyphens (U+002D) and spaces (U+0020).
 - 18.7. The words of a common name must always start with an upper-case letter, with the exception of conjunctions like "and", "of", "du", "und", "von", which should be lower-case only.
 - 18.8. Common names must follow English and German grammar and spelling rules respectively.
 - 18.9. Common names including obscene, vulgar, offensive or insulting terms are not accepted.
@@ -437,10 +446,10 @@ The author(s) and the year of publication of a basionym or genus/subgenus name.
 
 - 21.1. If there is more than one author, a maximum of three should be listed, in the formats "Author1 & Author2" or "Author1, Author2 & Author3" respectively. The format "Author1 et al." is not accepted for this data type.
 - 21.2. The author(s) must always be the second element of a data pair with BAS or TS, therefore be prepended by a BAS or TS. These paired data points belong together and should not be separated!
-- 21.3. The order and prioritization of author names should be the same as in the publication (first author listed in publication = first author shown on Lepitaxa).
-- 21.4. The author names must be their last name only, start with an upper-case letter and follow Guideline 18.6.
+- 21.3. The order and prioritization of author names should be as specified within the original taxon description. If there are multiple authors and none of them explicitly claims authorship of the respective taxon, then they should be simply listed as in the publication (first author listed in publication = first author shown on Lepitaxa).
+- 21.4. The author names must be their last name only, start with an upper-case letter and follow Guideline 18.6. Exceptions can be made if there are two or more authors with identical last names present, a classic example being "C. & R. Felder".
 - 21.5. The publication year only supports values in _YYYY_ format, starting at 1758.
-- 21.6. The publication year _YYYY_ value must be separated by a single comma (U+002C) followed by exactly ONE space (U+0020) from the author(s). 
+- 21.6. The publication year _YYYY_ value must be separated from the author(s) by a single comma (U+002C) followed by exactly one space (U+0020). 
 </details>
 
 ---
@@ -482,7 +491,7 @@ A reference to a scientific publication/dataset the phylogenetic data is based o
 <summary>Guidelines</summary>
 
 - 24.1. Type 1 references (`r`) should be used for publications with more than two authors. Only the first author is to be mentioned, which has the string " et al." appended automatically via JavaScript.
-- 24.2. Type 2 references (`r2`) should be used for publications with only one or two authors. If there's two, both authors need to be mentioned, separated by a single ampersand character (&, U+0026) and exactly one space before and after the "&".
+- 24.2. Type 2 references (`r2`) should be used for publications with only one or two authors. If there are two, both authors need to be mentioned, separated by a single ampersand character (&, U+0026) and exactly one space before and after the "&".
 - 24.3. References are supported for all species-level taxa (`a`, `ae`, `c`, `w`), genera, subgenera and species groups (`g`, `i`, `o`), family- and tribe-level taxa (`x`, `f`, `y`, `t`, `j`, `h`), paraphyla (`xp`) and orders (`x9`).
 - 24.4. References must always be the first element of a REF data triplet, therefore be followed by a REF_TITLE and REF_ID. These three data points belong together and should not be separated!
 - 24.5. References must be grouped and sorted AFTER all common names, basionyms, TS's, synonyms, microspecies or subspecies.
@@ -491,7 +500,7 @@ A reference to a scientific publication/dataset the phylogenetic data is based o
 - 24.8. The author names must be their last name only and follow Guideline 18.6.
 - 24.9. The publication year only supports values in _YYYY_ format, starting at 1998. This restriction should limit references to the ones providing "modern phylogeny". Even though older phylogenetic research from the 1980s and 1990s must be considered important pioneer work, the resulting data simply doesn't hold up to modern standards.
 - 24.10. The publication year _YYYY_ value follows Guideline 21.6.
-- 24.11. Referenced publications should always be based on molecular data, preferably as-precise-as-possible phylogenetics or phylogenomics. Referencing research based solely on morphology is only acceptable if there's nothing else available for a specific taxon.
+- 24.11. Referenced publications should always be based on molecular data, preferably as-precise-as-possible phylogenetics or phylogenomics. Referencing research based solely on morphology should be an exception and is only acceptable if there's nothing else available for a specific taxon.
 - 24.12. Referenced publications should preferentially be available in English, but are also accepted in German. If they are written in any other language, at least the abstract and results (including graphs/cladograms) should be available in English.
 - 24.13. Referenced publications must be unambiguously identifiable, preferentially via DOI. If there's no DOI available, a combination of Title + ISSN-L + Volume should be sufficient for identification, otherwise it will not be accepted.
 </details>
@@ -503,7 +512,7 @@ The title of a referenced scientific publication. This data type forms the secon
 <details>
 <summary>Guidelines</summary>
 
-- 25.1. The title should be taken straight from the publication, unmodified. If there's two or more titles in different languages available, English has priority 1 and should be used instead (if present), German has priority 2.
+- 25.1. The title should be taken straight from the publication, unmodified. If there are two or more titles in different languages available, English has priority 1 and should be used instead (if present), German has priority 2.
 - 25.2. Titles must always be the second element of a REF data triplet, therefore be prepended by a REF and appended by a REF_ID. These three data points belong together and should not be separated!
 - 25.3. The sorting follows Guideline 24.5.
 </details>
