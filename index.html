@@ -140,7 +140,7 @@ h2			{margin:0.4rem; font-size:2.7rem; font-weight:400; letter-spacing:0.25rem}
 </style>
 </head>
 
-<body onload="setT(); if (/#/.test(window.location.href)) sload()">
+<body onload="setT(); if (/#/.test(window.location.href)) iload()">
 <header><h1>LEPITAXA</h1> - A modern, phylogeny-based classification of the large insect order Lepidoptera (Butterflies & Moths) in a simple and lightweight format.<br><br>⌛ Initializing ...<br> <br>...<br>...</header>
 <svg id="lg" itemprop="logo" viewBox='0 0 200 200'><path d='M39 1972c-27-24-33-37-37-85-6-77 11-140 68-241 78-140 99-221 120-464 11-128 24-175 57-205 36-32 146-69 223-76l75-7-55-8c-79-11-129-37-176-88-34-37-43-56-54-112-34-179 49-430 190-580C521 30 573 1 635 0c79 0 114 47 229 317l84 195 4-139c4-145 14-183 48-183s44 38 48 183l4 139 84-195C1251 47 1286 0 1365 0c62 1 114 30 185 106 141 150 224 401 190 580-21 112-100 181-230 200l-55 8 75 7c77 7 187 44 223 76 33 30 46 77 57 205 21 243 42 324 120 464 57 101 74 164 68 241-4 48-10 61-37 85-39 35-81 36-171 5-102-37-204-122-346-293-132-159-283-396-340-536-15-38-30-66-33-63-2 3-12 26-20 52-29 84-73 84-102 0-8-26-18-49-20-52-3-3-18 25-33 63-57 140-208 377-340 536-142 171-244 256-346 293-90 31-132 30-171-5z' transform='matrix(.1 0 0 -.1 0 200)'/></svg>
 <svg id="v" fill="#AAA" viewBox="0 0 2820 389"><path d="M0 0v389h238v-61H69V0Zm371 0v389h248v-61H440V221h128v-58H440V62h179V0Zm376 0v389h69V241c43-1 88 1 127-19 36-18 58-56 60-96 4-36-7-78-39-98C928 4 884-1 843 0Zm131 63c22 4 46 15 53 39 9 27-6 61-34 69-26 10-54 8-81 9V60c21 1 42 0 62 3zm251-63v389h69V0Zm200 0v62h124v327h69V62h129V0Zm503 0-153 389h76l31-88h119l31 88h76L1858 0Zm14 125 39 122h-80zm244 264 114-201L2097 0h70l79 132 89-132h69l-123 189 130 200h-75l-90-140-85 140zM2640 0l-153 389h76l31-88h119l31 88h76L2666 0Zm14 125 39 122h-80z"/></svg>
@@ -106454,6 +106454,7 @@ $('header').style.display = "none";	////INIT complete
 
 // MAIN FUNCTIONS
 function sload() {spc.forEach(f=>{f.classList.add('open'); f.nextElementSibling.classList.remove('hide')})}; // Open all spoilers
+function iload() {var url = new RegExp(RegExp.escape(window.location.href)); spc.forEach(f=>{if (url.test(f.nextElementSibling.innerHTML)) {f.classList.add('open'); f.nextElementSibling.classList.remove('hide')}})}; // Open only spoilers containing URL taxon ID
 function togLn() {Lns.forEach(f=>{f.classList.toggle('de')}); $$('.EN,.DE').forEach(f=>{f.classList.toggle('hide')}); setT()}; // Toggle lang
 function setT() {var m = $('.x9').matches('.de');
 $('#al').innerHTML = (m) ? 'Alle Taxa zeigen und durchsuchen' : 'Show and search all taxa';
