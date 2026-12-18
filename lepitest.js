@@ -78,6 +78,12 @@ if (f.matches('.e,.e2,.d,.d2') && /Thaiwan/.test(d)) {i++; log += '[#' + i + s1 
 if (f.matches('p:not(.r,.r2,.l,.p,.p2)') && /(P|p)aplio/.test(d)) {i++; log += '[#' + i + s1 + 'Check the term "Papilio" for typos.\n'};
 if (f.matches('.a,.ae,.c,.k,.u,.ue,.e,.e2,.d,.d2') && /( -|- )/g.test(d)) {i++; log += '[#' + i + s1 + 'Check for excess spaces before/after the hyphen.\n'};
 
+// Major Butterfly/Moth & Falter/Motte terminology errors
+if (f.matches('#p .e') && /(M|m)oth$/.test(d)) {i++; log += '[#' + i + s1 + 'English common names of butterfly species should not end with "Moth". The obsolete term "Butterfly Moth" should be replaced with "Moth Butterfly".\n'};
+if (f.matches(':is(#n,#g,#b,#h,#c,#m,#a) .e') && /Butterfly$/.test(d)) {i++; log += '[#' + i + s1 + 'English common names of moth species should not end with "Butterfly". Use "Moth" or a more specific term isntead.\n'};
+if (f.matches(':is(#p,#n,#g,#b) .d') && /(M|m)otte$/.test(d)) {i++; log += '[#' + i + s1 + 'German common names of Macrolepidopterans should not end with "Motte", as this term strictly refers to Microlepidopterans in the german language. Either use the term "Falter" or a more specific term like "Spinner", "Spanner" or "Eule" instead.\n'};
+if (f.matches(':is(#h,#c,#m,#a) :is(.d,.d2)') && /(F|f)alter$/.test(d)) {i++; log += '[#' + i + s1 + 'German common names of Microlepidopterans should not end with "Falter", as this term usually refers to Macrolepidopterans in the german language. Either use the term "Motte" or a more specific ending like "...flügler" instead.\n'};
+
 // Taxon suffixes
 if (f.matches('.sh') && !(/(a|e|i)$/.test(d))) {i++; log += '[#' + i + s1 + 'The suffix of this synonym must match a valid higher level taxon.\n'};
 if (f.matches('[class^="x"]:not(.x,.xs)') && !(/a$/.test(d))) {i++; log += '[#' + i + s1 + sf + 'a".\n'};
