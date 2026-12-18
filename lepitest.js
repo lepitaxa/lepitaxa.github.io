@@ -121,7 +121,7 @@ if (f.matches('p:is(.u,.ue,.k,.v,.v2)+p:is(.b,.z,.n,.s,.s2,.s3,.s4)')) {i++; log
 if (f.matches('p:is(.p,.p2)+p:is(.e,.e2,.d,.d2,.b,.z,.n,[class^="s"],.u,.ue,.k,.v,.v2)')) {i++; log += '[#' + i + s4 + 'REF, REF_TITLE and REF_ID should be placed after common names, basionyms, type species designations, synonyms, SSP, SEG and PARENT.\n'};
 if (f.matches('.v,.v2') && !(f.matches(':is(.w)~p'))) {i++; log += '[#' + i + s4 + 'PARENT taxons must be located below a HYBR taxon.\n'};
 if (f.matches('.n') && !(f.matches(':is(.b,.z)+p')) || f.matches('.b,.z') && !(/, \d\d\d\d<\/span>/.test(d))) {i++; log += '[#' + i + s4 + 'Every BAS and TS must be directly followed by a proper AUT.\n'};
-if (f.matches('.v2') && !(f.matches('p:is(.v)+p'))) {i++; log += '[#' + i + s4 + 'A hybrid PARENT taxon must be directly followed by the second PARENT.\n'};
+if (f.matches('.v2') && !(f.matches('p.v+p')) || f.matches('.v') && !(f.nextElementSibling.matches('.v2'))) {i++; log += '[#' + i + s4 + 'A hybrid PARENT taxon must be directly followed by the second PARENT.\n'};
 if (f.matches('.l') && !(f.matches('p:is(.r,.r2)+p')) || f.matches('.p,.p2') && !(f.matches('p.l+p'))) {i++; log += '[#' + i + s4 + 'Every REF must be followed by a proper REF_TITLE and REF_ID.\n'};
 
 // Data types
@@ -301,7 +301,6 @@ while (sib) {
 
 if (c == 1) {i++; log += '[#' + i + ']  Invalid number of SUBGEN detected for GEN "' + f.innerHTML + '". There should be none or more than one present.\n'};
 });
-
 
 // Check for SUBGEN containing only a single SPGR
 $$('.i').forEach(f=>{
