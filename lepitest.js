@@ -253,7 +253,7 @@ while (sib) {
 	sib = sib.nextElementSibling}});
 
 
-////5 SUBGEN and SPGR specific checks
+////5 SUBGEN, SPGR and AGG specific checks
 
 // Check for incorrect SPGR names
 $$('.o').forEach(f=>{
@@ -313,6 +313,37 @@ while (sib) {
 	sib = sib.nextElementSibling};
 
 if (c == 1) {i++; log += '[#' + i + ']  Invalid number of SPGR detected for SUBGEN "' + f.innerHTML + '". There should be none or more than one present.\n'};
+});
+
+// Check for AGG containing only a single SEG
+$$('.c').forEach(f=>{
+var c = 0;
+
+var sib = f.nextElementSibling;
+while (sib) {
+	if (sib.matches('.k')) c++;
+	if (sib.matches('p:not(.e,.d,.b,.z,.n,.s,.s2,.s3,.s4,.k,.r,.r2,.l,.p,.p2)')) break
+	sib = sib.nextElementSibling};
+
+if (c == 1) {i++; log += '[#' + i + ']  Invalid number of SEG detected for AGG "' + f.innerHTML + '". There should be at least two SEG present to form a proper AGG.\n'};
+});
+
+// Check for AGG not containing its nominate SEG
+$$('.c').forEach(f=>{
+var testArray = []; testArray.push(f.innerHTML.replace(' agg.',''));
+
+var sib = f.nextElementSibling;
+while (sib) {
+	if (sib.matches('.k')) testArray.push(sib.innerHTML);
+	if (sib.matches('p:not(.e,.d,.b,.z,.n,.s,.s2,.s3,.s4,.k,.r,.r2,.l,.p,.p2)')) break
+	sib = sib.nextElementSibling};
+
+var c = 0;
+for (let t = 0; t < testArray.length - 1; t++) {
+	if (testArray[0].localeCompare(testArray[t+1], 'en') == 0) c++
+};
+
+if (c == 0) {i++; log += '[#' + i + ']  Missing nominate SEG detected within AGG "' + f.innerHTML + '".\n'};
 });
 
 

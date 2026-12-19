@@ -324,9 +324,10 @@ A species aggregate (species complex, superspecies epithet, DE "Artenkomplex", "
 <summary>Guidelines</summary>
 
 - 13.1. The sorting of species aggregates follows Guideline 12.1., due to them being treated like species internally.
-- 13.2. The aggregate's epithet is identical to its oldest (= first described) microspecies.
+- 13.2. The aggregate's epithet is identical to its oldest (= first described) microspecies, the "nominate microspecies/segregate".
 - 13.3. Species aggregates must be strictly monophyletic, even when there are other superficially indistinguishable, but more distantly related species within the same genus, which could be tempting to be included in the aggregate.
 - 13.4. Species aggregates cannot contain subspecies, which would barely make sense anyway due to the encompassed microspecies often not being clearly separated themselves. Instead, species segregates should be used.
+- 13.5. Species aggregates must contain at least two microspecies, one being the nominate one.
 </details>
 
 ---
